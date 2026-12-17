@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" version="24.7.17" type="device">
+  <diagram id="architecture-layered" name="architecture-layered">
+    <mxGraphModel dx="2040" dy="1400" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2040" pageHeight="1400" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="page-bg" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=none;locked=1;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="2040" height="1400" as="geometry" />
+        </mxCell>
+        <mxCell id="v1" value="图 1　校园二手教材交易平台架构风格落地图：分层单体（主）＋ 轻量事件驱动（辅）" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Microsoft YaHei;fontSize=27;fontColor=#0F172A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="26" width="1940" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="v2" value="质量属性驱动：可维护性 · 安全性 · 性能　｜　主调用链自上而下单向依赖；基础设施层通过依赖倒置实现领域接口；右侧事件辅链只承担通知与审计，不进入核心交易事务" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Microsoft YaHei;fontSize=14.5;fontColor=#475569;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="50" y="76" width="1940" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v3" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;arcSize=10;" vertex="1" parent="1">
+          <mxGeometry x="50" y="118" width="1430" height="202" as="geometry" />
+        </mxCell>
+        <mxCell id="v4" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.35;&quot;&gt;&lt;div style=&quot;font-size:21px;font-weight:bold;letter-spacing:1px;&quot;&gt;表现层&lt;/div&gt;&lt;div style=&quot;font-size:11.5px;opacity:.88;margin-top:1px;&quot;&gt;Presentation&lt;/div&gt;&lt;div style=&quot;height:8px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:12.5px;font-weight:bold;&quot;&gt;职责&lt;/div&gt;&lt;div style=&quot;font-size:11.5px;&quot;&gt;页面渲染 · 路由 · 表单校验&lt;br&gt;Pinia 状态管理 · Axios 调用&lt;/div&gt;&lt;div style=&quot;height:5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:11px;opacity:.92;&quot;&gt;禁止：业务规则 / 直接访问 DB&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2563EB;strokeColor=none;fontColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=14;spacingTop=11;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="64" y="130" width="250" height="178" as="geometry" />
+        </mxCell>
+        <mxCell id="v5" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.3;&quot;&gt;&lt;div style=&quot;font-size:16px;font-weight:bold;color:#0F172A;&quot;&gt;教材检索与详情&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#475569;margin-top:5px;&quot;&gt;关键词筛选 · 分页 · 教材详情&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2563EB;strokeWidth=1.4;align=center;verticalAlign=middle;arcSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="318" y="138" width="258" height="162" as="geometry" />
+        </mxCell>
+        <mxCell id="v6" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.3;&quot;&gt;&lt;div style=&quot;font-size:16px;font-weight:bold;color:#0F172A;&quot;&gt;发布与收藏&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#475569;margin-top:5px;&quot;&gt;发布表单 · 图片上传 · 收藏&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2563EB;strokeWidth=1.4;align=center;verticalAlign=middle;arcSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="592" y="138" width="258" height="162" as="geometry" />
+        </mxCell>
+        <mxCell id="v7" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.3;&quot;&gt;&lt;div style=&quot;font-size:16px;font-weight:bold;color:#0F172A;&quot;&gt;订单与评价&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#475569;margin-top:5px;&quot;&gt;下单 · 订单状态 · 评价&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2563EB;strokeWidth=1.4;align=center;verticalAlign=middle;arcSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="866" y="138" width="258" height="162" as="geometry" />
+        </mxCell>
+        <mxCell id="v8" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.3;&quot;&gt;&lt;div style=&quot;font-size:16px;font-weight:bold;color:#0F172A;&quot;&gt;管理后台&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#475569;margin-top:5px;&quot;&gt;教材审核 · 用户管理 · 举报&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2563EB;strokeWidth=1.4;align=center;verticalAlign=middle;arcSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="138" width="258" height="162" as="geometry" />
+        </mxCell>
+        <mxCell id="v9" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFEFF;strokeColor=#0E7490;strokeWidth=1.5;arcSize=10;" vertex="1" parent="1">
+          <mxGeometry x="50" y="352" width="1430" height="202" as="geometry" />
+        </mxCell>
+        <mxCell id="v10" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.35;&quot;&gt;&lt;div style=&quot;font-size:21px;font-weight:bold;letter-spacing:1px;&quot;&gt;接口层&lt;/div&gt;&lt;div style=&quot;font-size:11.5px;opacity:.88;margin-top:1px;&quot;&gt;Interface / REST API&lt;/div&gt;&lt;div style=&quot;height:8px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:12.5px;font-weight:bold;&quot;&gt;职责&lt;/div&gt;&lt;div style=&quot;font-size:11.5px;&quot;&gt;HTTP 协议适配 · 鉴权入口&lt;br&gt;入参校验 · 状态码映射&lt;/div&gt;&lt;div style=&quot;height:5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:11px;opacity:.92;&quot;&gt;禁止：写业务规则 / 直接调仓储实现&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0E7490;strokeColor=none;fontColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=14;spacingTop=11;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="64" y="364" width="250" height="178" as="geometry" />
+        </mxCell>
+        <mxCell id="v11" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.3;&quot;&gt;&lt;div style=&quot;font-size:16px;font-weight:bold;color:#0F172A;&quot;&gt;AuthController&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#475569;margin-top:5px;&quot;&gt;/api/v1/users · /sessions&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0E7490;strokeWidth=1.4;align=center;verticalAlign=middle;arcSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="318" y="372" width="258" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="v12" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.3;&quot;&gt;&lt;div style=&quot;font-size:16px;font-weight:bold;color:#0F172A;&quot;&gt;TextbookController&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#475569;margin-top:5px;&quot;&gt;检索 · 发布 · 收藏 · 图片&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0E7490;strokeWidth=1.4;align=center;verticalAlign=middle;arcSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="592" y="372" width="258" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="v13" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.3;&quot;&gt;&lt;div style=&quot;font-size:16px;font-weight:bold;color:#0F172A;&quot;&gt;OrderController&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#475569;margin-top:5px;&quot;&gt;下单 · 状态流转 · 评价&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0E7490;strokeWidth=1.4;align=center;verticalAlign=middle;arcSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="866" y="372" width="258" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="v14" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.3;&quot;&gt;&lt;div style=&quot;font-size:16px;font-weight:bold;color:#0F172A;&quot;&gt;AdminController&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#475569;margin-top:5px;&quot;&gt;审核 · 举报 · 用户管理&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0E7490;strokeWidth=1.4;align=center;verticalAlign=middle;arcSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="372" width="258" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="v15" value="&lt;div style=&quot;font-family:Microsoft YaHei;font-size:12.5px;color:#0F172A;line-height:1.3;&quot;&gt;横切关注点：JWT 认证过滤器　｜　CORS 精确来源白名单 + OPTIONS 预检　｜　DTO 参数校验　｜　统一异常 ↔ HTTP 状态码&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0E7490;dashed=1;dashPattern=4 3;align=left;verticalAlign=middle;spacingLeft=14;spacingRight=12;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="318" y="472" width="1142" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="v16" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#047857;strokeWidth=1.5;arcSize=10;" vertex="1" parent="1">
+          <mxGeometry x="50" y="586" width="1430" height="202" as="geometry" />
+        </mxCell>
+        <mxCell id="v17" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.35;&quot;&gt;&lt;div style=&quot;font-size:21px;font-weight:bold;letter-spacing:1px;&quot;&gt;应用层&lt;/div&gt;&lt;div style=&quot;font-size:11.5px;opacity:.88;margin-top:1px;&quot;&gt;Application&lt;/div&gt;&lt;div style=&quot;height:8px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:12.5px;font-weight:bold;&quot;&gt;职责&lt;/div&gt;&lt;div style=&quot;font-size:11.5px;&quot;&gt;用例编排 · 事务边界&lt;br&gt;资源归属校验 · 发布领域事件&lt;/div&gt;&lt;div style=&quot;height:5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:11px;opacity:.92;&quot;&gt;禁止：写 SQL / 依赖具体框架细节&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#047857;strokeColor=none;fontColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=14;spacingTop=11;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="64" y="598" width="250" height="178" as="geometry" />
+        </mxCell>
+        <mxCell id="v18" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.3;&quot;&gt;&lt;div style=&quot;font-size:16px;font-weight:bold;color:#0F172A;&quot;&gt;UserAppService&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#475569;margin-top:5px;&quot;&gt;注册登录 · 个人资料 · 角色分配&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#047857;strokeWidth=1.4;align=center;verticalAlign=middle;arcSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="318" y="606" width="258" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="v19" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.3;&quot;&gt;&lt;div style=&quot;font-size:16px;font-weight:bold;color:#0F172A;&quot;&gt;TextbookAppService&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#475569;margin-top:5px;&quot;&gt;发布 · 检索 · 上下架 · 图片&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#047857;strokeWidth=1.4;align=center;verticalAlign=middle;arcSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="592" y="606" width="258" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="v20" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.3;&quot;&gt;&lt;div style=&quot;font-size:16px;font-weight:bold;color:#0F172A;&quot;&gt;OrderAppService&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#475569;margin-top:5px;&quot;&gt;创建订单 · 确认 · 完成 · 评价&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#047857;strokeWidth=1.4;align=center;verticalAlign=middle;arcSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="866" y="606" width="258" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="v21" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.3;&quot;&gt;&lt;div style=&quot;font-size:16px;font-weight:bold;color:#0F172A;&quot;&gt;AdminAppService&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#475569;margin-top:5px;&quot;&gt;教材审核 · 举报处理 · 用户管理&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#047857;strokeWidth=1.4;align=center;verticalAlign=middle;arcSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="606" width="258" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="v22" value="&lt;div style=&quot;font-family:Microsoft YaHei;font-size:12.5px;color:#0F172A;line-height:1.3;&quot;&gt;事务边界：一个用例一个本地事务　｜　跨模块协作只调用应用服务或领域接口　｜　事件通过 DomainEventPublisher 抽象发布&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#047857;dashed=1;dashPattern=4 3;align=left;verticalAlign=middle;spacingLeft=14;spacingRight=12;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="318" y="706" width="1142" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="v23" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#B45309;strokeWidth=1.5;arcSize=10;" vertex="1" parent="1">
+          <mxGeometry x="50" y="820" width="1430" height="202" as="geometry" />
+        </mxCell>
+        <mxCell id="v24" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.35;&quot;&gt;&lt;div style=&quot;font-size:21px;font-weight:bold;letter-spacing:1px;&quot;&gt;领域层&lt;/div&gt;&lt;div style=&quot;font-size:11.5px;opacity:.88;margin-top:1px;&quot;&gt;Domain&lt;/div&gt;&lt;div style=&quot;height:8px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:12.5px;font-weight:bold;&quot;&gt;职责&lt;/div&gt;&lt;div style=&quot;font-size:11.5px;&quot;&gt;核心业务规则 · 实体/值对象&lt;br&gt;状态机 · 仓储与事件接口&lt;/div&gt;&lt;div style=&quot;height:5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:11px;opacity:.92;&quot;&gt;禁止：依赖 Web / 持久化框架&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B45309;strokeColor=none;fontColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=14;spacingTop=11;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="64" y="832" width="250" height="178" as="geometry" />
+        </mxCell>
+        <mxCell id="v25" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.3;&quot;&gt;&lt;div style=&quot;font-size:16px;font-weight:bold;color:#0F172A;&quot;&gt;用户与权限&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#475569;margin-top:5px;&quot;&gt;User · Role · Permission · 账号状态&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#B45309;strokeWidth=1.4;align=center;verticalAlign=middle;arcSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="318" y="840" width="258" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="v26" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.3;&quot;&gt;&lt;div style=&quot;font-size:16px;font-weight:bold;color:#0F172A;&quot;&gt;教材&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#475569;margin-top:5px;&quot;&gt;Textbook · Category · 审核状态机&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#B45309;strokeWidth=1.4;align=center;verticalAlign=middle;arcSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="592" y="840" width="258" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="v27" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.3;&quot;&gt;&lt;div style=&quot;font-size:16px;font-weight:bold;color:#0F172A;&quot;&gt;交易&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#475569;margin-top:5px;&quot;&gt;Order · Review · 金额快照 · 成色&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#B45309;strokeWidth=1.4;align=center;verticalAlign=middle;arcSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="866" y="840" width="258" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="v28" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.3;&quot;&gt;&lt;div style=&quot;font-size:16px;font-weight:bold;color:#0F172A;&quot;&gt;运营&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#475569;margin-top:5px;&quot;&gt;Report · AuditRecord · 通知规则&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#B45309;strokeWidth=1.4;align=center;verticalAlign=middle;arcSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="840" width="258" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="v29" value="&lt;div style=&quot;font-family:Microsoft YaHei;font-size:12.5px;color:#0F172A;line-height:1.3;&quot;&gt;领域接口（由基础设施层实现）：IUserRepository · ITextbookRepository · IOrderRepository · IReportRepository · DomainEventPublisher　（依赖倒置 DIP）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#B45309;dashed=1;dashPattern=4 3;align=left;verticalAlign=middle;spacingLeft=14;spacingRight=12;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="318" y="940" width="1142" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="v30" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#6D28D9;strokeWidth=1.5;arcSize=10;" vertex="1" parent="1">
+          <mxGeometry x="50" y="1054" width="1430" height="202" as="geometry" />
+        </mxCell>
+        <mxCell id="v31" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.35;&quot;&gt;&lt;div style=&quot;font-size:21px;font-weight:bold;letter-spacing:1px;&quot;&gt;基础设施层&lt;/div&gt;&lt;div style=&quot;font-size:11.5px;opacity:.88;margin-top:1px;&quot;&gt;Infrastructure&lt;/div&gt;&lt;div style=&quot;height:8px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:12.5px;font-weight:bold;&quot;&gt;职责&lt;/div&gt;&lt;div style=&quot;font-size:11.5px;&quot;&gt;持久化 · 事件总线 · 文件&lt;br&gt;JWT/BCrypt · 缓存等技术细节&lt;/div&gt;&lt;div style=&quot;height:5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:11px;opacity:.92;&quot;&gt;仅实现领域层定义的接口&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#6D28D9;strokeColor=none;fontColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=14;spacingTop=11;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="64" y="1066" width="250" height="178" as="geometry" />
+        </mxCell>
+        <mxCell id="v32" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.3;&quot;&gt;&lt;div style=&quot;font-size:16px;font-weight:bold;color:#0F172A;&quot;&gt;MySQL 仓储实现&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#475569;margin-top:5px;&quot;&gt;MyBatis / JDBC · 14 张表&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6D28D9;strokeWidth=1.4;align=center;verticalAlign=middle;arcSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="322" y="1074" width="204" height="162" as="geometry" />
+        </mxCell>
+        <mxCell id="v33" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.3;&quot;&gt;&lt;div style=&quot;font-size:16px;font-weight:bold;color:#0F172A;&quot;&gt;事件总线与监听器&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#475569;margin-top:5px;&quot;&gt;进程内事件 · AFTER_COMMIT&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6D28D9;strokeWidth=1.4;align=center;verticalAlign=middle;arcSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="542" y="1074" width="204" height="162" as="geometry" />
+        </mxCell>
+        <mxCell id="v34" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.3;&quot;&gt;&lt;div style=&quot;font-size:16px;font-weight:bold;color:#0F172A;&quot;&gt;认证与密码&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#475569;margin-top:5px;&quot;&gt;JWT 签发校验 · BCrypt&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6D28D9;strokeWidth=1.4;align=center;verticalAlign=middle;arcSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="762" y="1074" width="204" height="162" as="geometry" />
+        </mxCell>
+        <mxCell id="v35" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.3;&quot;&gt;&lt;div style=&quot;font-size:16px;font-weight:bold;color:#0F172A;&quot;&gt;对象存储&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#475569;margin-top:5px;&quot;&gt;教材图片 · 预签名 URL&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6D28D9;strokeWidth=1.4;align=center;verticalAlign=middle;arcSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="982" y="1074" width="204" height="162" as="geometry" />
+        </mxCell>
+        <mxCell id="v36" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.3;&quot;&gt;&lt;div style=&quot;font-size:16px;font-weight:bold;color:#0F172A;&quot;&gt;缓存预留（可选）&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#475569;margin-top:5px;&quot;&gt;Redis 列表缓存 · 后续接入&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6D28D9;strokeWidth=1.4;align=center;verticalAlign=middle;arcSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="1202" y="1074" width="204" height="162" as="geometry" />
+        </mxCell>
+        <mxCell id="gap-a0" value="" style="rounded=0;fillColor=none;strokeColor=none;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="693" y="318" width="4" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="gap-b0" value="" style="rounded=0;fillColor=none;strokeColor=none;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="693" y="350" width="4" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="e37" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#334155;strokeWidth=2.4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="gap-a0" target="gap-b0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v38" value="&lt;div style=&quot;font-family:Microsoft YaHei;font-size:12px;color:#0F172A;&quot;&gt;HTTP / JSON（表现层 → 接口层）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1;align=left;verticalAlign=middle;spacingLeft=10;arcSize=40;" vertex="1" parent="1">
+          <mxGeometry x="707" y="323" width="230" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="gap-a1" value="" style="rounded=0;fillColor=none;strokeColor=none;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="693" y="552" width="4" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="gap-b1" value="" style="rounded=0;fillColor=none;strokeColor=none;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="693" y="584" width="4" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="e39" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#334155;strokeWidth=2.4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="gap-a1" target="gap-b1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v40" value="&lt;div style=&quot;font-family:Microsoft YaHei;font-size:12px;color:#0F172A;&quot;&gt;调用应用用例，不写业务规则（接口层 → 应用层）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1;align=left;verticalAlign=middle;spacingLeft=10;arcSize=40;" vertex="1" parent="1">
+          <mxGeometry x="707" y="557" width="330" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="gap-a2" value="" style="rounded=0;fillColor=none;strokeColor=none;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="693" y="786" width="4" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="gap-b2" value="" style="rounded=0;fillColor=none;strokeColor=none;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="693" y="818" width="4" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="e41" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#334155;strokeWidth=2.4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="gap-a2" target="gap-b2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v42" value="&lt;div style=&quot;font-family:Microsoft YaHei;font-size:12px;color:#0F172A;&quot;&gt;调用领域对象 / 领域服务（应用层 → 领域层）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1;align=left;verticalAlign=middle;spacingLeft=10;arcSize=40;" vertex="1" parent="1">
+          <mxGeometry x="707" y="791" width="310" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="dip-src" value="" style="rounded=0;fillColor=none;strokeColor=none;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="1448" y="1052" width="4" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="dip-tgt" value="" style="rounded=0;fillColor=none;strokeColor=none;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="1448" y="1020" width="4" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="e43" value="" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=5 3;endArrow=block;endFill=0;endSize=8;strokeColor=#6D28D9;strokeWidth=2;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="dip-src" target="dip-tgt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v44" value="&lt;div style=&quot;font-family:Microsoft YaHei;font-size:12px;color:#5B21B6;font-weight:bold;&quot;&gt;▲ 依赖倒置（DIP）：基础设施层实现领域层定义的仓储 / 事件接口&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAF5FF;strokeColor=#C4B5FD;strokeWidth=1;align=right;verticalAlign=middle;spacingRight=10;arcSize=40;" vertex="1" parent="1">
+          <mxGeometry x="890" y="1025" width="540" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="v45" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#64748B;strokeWidth=1.5;dashed=1;dashPattern=6 4;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry x="1510" y="118" width="480" height="1138" as="geometry" />
+        </mxCell>
+        <mxCell id="v46" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.35;&quot;&gt;&lt;div style=&quot;font-size:18px;font-weight:bold;color:#FFFFFF;&quot;&gt;轻量事件驱动辅链&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#CBD5E1;margin-top:3px;&quot;&gt;只做通知与审计，不参与核心交易一致性&lt;br&gt;核心交易仍由应用层本地事务同步完成&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E293B;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=14;" vertex="1" parent="1">
+          <mxGeometry x="1524" y="132" width="452" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="v47" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.35;&quot;&gt;&lt;div style=&quot;font-size:14.5px;font-weight:bold;color:#0F172A;&quot;&gt;① 领域事件发布&lt;/div&gt;&lt;div style=&quot;font-size:11.5px;color:#475569;margin-top:3px;&quot;&gt;OrderCompleted · TextbookApproved&lt;br&gt;ReportHandled · ReviewSubmitted&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#334155;strokeWidth=1.4;align=center;verticalAlign=middle;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="1534" y="230" width="432" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="v48" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.35;&quot;&gt;&lt;div style=&quot;font-size:14.5px;font-weight:bold;color:#0F172A;&quot;&gt;② 进程内事件总线&lt;/div&gt;&lt;div style=&quot;font-size:11.5px;color:#475569;margin-top:3px;&quot;&gt;DomainEventPublisher 实现&lt;br&gt;@TransactionalEventListener(AFTER_COMMIT)&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#334155;strokeWidth=1.4;align=center;verticalAlign=middle;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="1534" y="348" width="432" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="v49" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.35;&quot;&gt;&lt;div style=&quot;font-size:14.5px;font-weight:bold;color:#0F172A;&quot;&gt;③ NotificationListener&lt;/div&gt;&lt;div style=&quot;font-size:11.5px;color:#475569;margin-top:3px;&quot;&gt;生成站内通知 → notification 表&lt;br&gt;失败只重试通知，不回滚已提交交易&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0F766E;strokeWidth=1.4;align=center;verticalAlign=middle;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="1534" y="466" width="432" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="v50" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.35;&quot;&gt;&lt;div style=&quot;font-size:14.5px;font-weight:bold;color:#0F172A;&quot;&gt;④ AuditListener&lt;/div&gt;&lt;div style=&quot;font-size:11.5px;color:#475569;margin-top:3px;&quot;&gt;写审核/操作审计 → audit_record 表&lt;br&gt;与通知监听器相互独立&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0F766E;strokeWidth=1.4;align=center;verticalAlign=middle;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="1534" y="590" width="432" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="v51" value="&lt;div style=&quot;font-family:Microsoft YaHei;line-height:1.35;&quot;&gt;&lt;div style=&quot;font-size:14.5px;font-weight:bold;color:#0F172A;&quot;&gt;演进预留（当前不引入）&lt;/div&gt;&lt;div style=&quot;font-size:11.5px;color:#475569;margin-top:3px;&quot;&gt;消息队列 RabbitMQ / RocketMQ&lt;br&gt;仅在通知量大、需要跨进程解耦时替换&lt;br&gt;事件接口不变，业务代码无需修改&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#B45309;strokeWidth=1.4;align=center;verticalAlign=middle;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="1534" y="720" width="432" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-a0" value="" style="rounded=0;fillColor=none;strokeColor=none;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="1748.0" y="228" width="4" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-b0" value="" style="rounded=0;fillColor=none;strokeColor=none;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="1748.0" y="316" width="4" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-a1" value="" style="rounded=0;fillColor=none;strokeColor=none;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="1748.0" y="346" width="4" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-b1" value="" style="rounded=0;fillColor=none;strokeColor=none;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="1748.0" y="434" width="4" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-a2" value="" style="rounded=0;fillColor=none;strokeColor=none;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="1748.0" y="464" width="4" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-b2" value="" style="rounded=0;fillColor=none;strokeColor=none;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="1748.0" y="558" width="4" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-a3" value="" style="rounded=0;fillColor=none;strokeColor=none;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="1748.0" y="588" width="4" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-b3" value="" style="rounded=0;fillColor=none;strokeColor=none;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="1748.0" y="682" width="4" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-a4" value="" style="rounded=0;fillColor=none;strokeColor=none;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="1748.0" y="718" width="4" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-b4" value="" style="rounded=0;fillColor=none;strokeColor=none;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="1748.0" y="830" width="4" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="e52" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#475569;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="lane-b0" target="lane-a1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e53" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#475569;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="lane-b1" target="lane-a2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e54" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#475569;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="lane-b1" target="lane-a3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e55" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#475569;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="lane-b3" target="lane-a4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v56" value="&lt;div style=&quot;font-family:Microsoft YaHei;font-size:12px;color:#334155;line-height:1.55;text-align:left;&quot;&gt;&lt;b style=&quot;font-size:13px;color:#0F172A;&quot;&gt;一致性边界与演进条件&lt;/b&gt;&lt;br&gt;• 事件只服务通知与审计，核心交易（下单、扣减、评价）仍由本地事务保证 ACID。&lt;br&gt;• 监听器在事务提交后执行；通知失败只重试通知，不回滚已提交交易。&lt;br&gt;• 单体内用进程内事件即可；当通知量增大或拆分为独立服务时，再以消息队列替换 DomainEventPublisher 实现，业务代码不变。&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1;align=left;verticalAlign=middle;spacingLeft=14;spacingRight=14;" vertex="1" parent="1">
+          <mxGeometry x="1534" y="878" width="432" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="evt-from-app" value="" style="rounded=0;fillColor=none;strokeColor=none;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="1478" y="652" width="4" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="evt-to-node" value="" style="rounded=0;fillColor=none;strokeColor=none;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="1532" y="272" width="4" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="e57" value="发布事件" style="edgeStyle=none;rounded=1;html=1;dashed=1;dashPattern=3 3;endArrow=open;endSize=7;strokeColor=#64748B;strokeWidth=1.8;fontFamily=Microsoft YaHei;fontSize=11.5;fontColor=#475569;labelBackgroundColor=#F8FAFC;" edge="1" parent="1" source="evt-from-app" target="evt-to-node">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1495" y="654" />
+              <mxPoint x="1495" y="274" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v58" value="&lt;div style=&quot;font-family:Microsoft YaHei;font-size:12.5px;color:#334155;line-height:1.5;&quot;&gt;&lt;b&gt;读图说明：&lt;/b&gt;实线箭头 = 同步调用（只允许上层调用下层）；虚线箭头 = 依赖倒置（基础设施实现领域接口）或事件发布；事件监听在事务提交后执行。&lt;br&gt;&lt;b&gt;风格落点：&lt;/b&gt;关注点分离 → 五层职责隔离；可维护性 → 领域层只依赖仓储/事件接口，替换实现不改业务；安全性 → 接口层统一 JWT 鉴权与 CORS 白名单，应用层做资源归属校验；性能 → 教材检索走（status, category_id, created_at）组合索引，列表缓存预留 Redis；事件辅链 → 通知/审计异步解耦但可降级。&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1;align=left;verticalAlign=middle;spacingLeft=16;spacingRight=16;" vertex="1" parent="1">
+          <mxGeometry x="50" y="1272" width="1940" height="104" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
